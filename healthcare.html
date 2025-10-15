@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthcare Appointment System</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f5f9ff;
+      color: #333;
+    }
+
+    header {
+      background: #0078b7;
+      color: white;
+      padding: 1rem 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      background: #e6f2ff;
+      padding: 0.5rem;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #0078b7;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #005f8c;
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .hero {
+      background: linear-gradient(to right, #dff3ff, #b8e5ff);
+      padding: 100px 20px;
+    }
+
+    .hero h2 {
+      font-size: 2em;
+      color: #0078b7;
+    }
+
+    .hero p {
+      margin: 15px 0;
+      font-size: 1.1em;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 25px;
+      background: #0078b7;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #005f8c;
+    }
+
+    .content ul {
+      list-style: none;
+      padding: 10px;
+    }
+
+    .content ul li {
+      margin: 8px 0;
+    }
+
+    .doctors {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .doctor-card {
+      background: white;
+      width: 200px;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .doctor-card img {
+      width: 100%;
+      border-radius: 50%;
+    }
+
+    .form-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    form {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      width: 320px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+
+    form label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    form input, form select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    form button {
+      margin-top: 15px;
+      width: 100%;
+      padding: 10px;
+      background: #0078b7;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    form button:hover {
+      background: #005f8c;
+    }
+
+    footer {
+      background: #0078b7;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    @media(max-width: 768px) {
+      .doctors {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Healthcare Appointment System</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#doctors">Doctors</a></li>
+      <li><a href="#appointment">Appointment</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="hero">
+    <h2>Your Health, Our Priority</h2>
+    <p>Book your doctor appointments easily and quickly.</p>
+    <a href="#appointment" class="btn">Book Appointment</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="content">
+    <h2>About Us</h2>
+    <p>We provide a simple and efficient way for patients to book and manage their healthcare appointments online.</p>
+    <h3>Key Features</h3>
+    <ul>
+      <li>✔ Online appointment booking & cancellation</li>
+      <li>✔ Doctor availability tracking</li>
+      <li>✔ Electronic medical records</li>
+      <li>✔ Admin control panel</li>
+      <li>✔ Secure data management</li>
+    </ul>
+  </section>
+
+  <!-- Doctors Section -->
+  <section id="doctors">
+    <h2>Our Doctors</h2>
+    <div class="doctors">
+      <div class="doctor-card">
+        <img src="https://via.placeholder.com/150" alt="Dr. Anitha">
+        <h3>Dr. Anitha Rao</h3>
+        <p>Cardiologist</p>
+      </div>
+
+      <div class="doctor-card">
+        <img src="https://via.placeholder.com/150" alt="Dr. Rajesh">
+        <h3>Dr. Rajesh Kumar</h3>
+        <p>Dermatologist</p>
+      </div>
+
+      <div class="doctor-card">
+        <img src="https://via.placeholder.com/150" alt="Dr. Priya">
+        <h3>Dr. Priya Sharma</h3>
+        <p>Pediatrician</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment Section -->
+  <section id="appointment">
+    <h2>Book an Appointment</h2>
+    <div class="form-container">
+      <form>
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Doctor</label>
+        <select required>
+          <option>Select Doctor</option>
+          <option>Dr. Anitha Rao - Cardiologist</option>
+          <option>Dr. Rajesh Kumar - Dermatologist</option>
+          <option>Dr. Priya Sharma - Pediatrician</option>
+        </select>
+
+        <label>Date</label>
+        <input type="date" required>
+
+        <label>Time</label>
+        <input type="time" required>
+
+        <button type="submit">Confirm Appointment</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="content">
+    <h2>Contact Us</h2>
+    <p>Email: support@healthcare.com</p>
+    <p>Phone: +91 936123224</p>
+    <p>Address: DMI Engineering College, India</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Healthcare Appointment System | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
